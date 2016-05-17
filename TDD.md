@@ -1,0 +1,8 @@
+# Jasmine
+
+![](https://camo.githubusercontent.com/356c02397d0b65bb37ee7b19f7966d60c4256943/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f656e2f322f32322f4c6f676f5f6a61736d696e652e737667)
+
+I decided to use Jasmine framework for testing my code. 
+
+
+
