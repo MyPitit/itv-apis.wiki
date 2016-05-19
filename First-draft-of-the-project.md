@@ -1,4 +1,4 @@
-This is the very first draft of the `Home page'. For this view I will be using the Channels API:
+This is the very first draft for the `Home page`. For this view I will be using the Channels API:
 
 ```
 http://fetd.prod.cps.awseuwest1.itvcloud.zone/platform/itvonline/samsung/channels?broadcaster=ITV
